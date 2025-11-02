@@ -4,7 +4,6 @@
 #define MAX_NAME_LENGTH 50
 
 
-
 ///structs *********************************************
 struct student
 {
